@@ -1,0 +1,80 @@
+html:has(#feka-cita[open]) { overflow:hidden }
+#feka-cita {
+  --cita-wine:#74182e;
+  position:fixed;
+  inset:0;
+  margin:auto;
+  width:min(490px,calc(100vw - 24px));
+  max-width:none;
+  max-height:calc(100vh - 32px);
+  max-height:calc(100dvh - 32px);
+  background:#fffaf8;
+  color:#381723;
+  border:0;
+  border-radius:24px;
+  padding:clamp(20px,4vw,30px);
+  font:400 1rem/1.45 'DM Sans',sans-serif;
+  text-align:left;
+  box-shadow:0 16px 90px #3d102730;
+  overflow:auto;
+  overscroll-behavior:contain;
+  color-scheme:light;
+}
+#feka-cita, #feka-cita * { box-sizing:border-box }
+#feka-cita::backdrop { background:rgba(43,12,24,.44); backdrop-filter:blur(5px) }
+#feka-cita [hidden] { display:none!important }
+#feka-cita h2 {
+  color:var(--cita-wine); font:400 clamp(2.1rem,7vw,2.75rem)/1.08 'Cormorant Garamond',serif;
+  letter-spacing:-.04em; padding-right:36px; margin:0; outline:none;
+}
+#feka-cita p { margin:8px 0 16px; font:inherit; color:#664653; letter-spacing:normal }
+#feka-cita button, #feka-cita a { background:none; font:inherit; cursor:pointer; color:var(--cita-wine); padding:0; border:0 }
+#feka-cita .cita-x {
+  position:absolute; top:14px; right:14px; width:42px; height:42px;
+  display:grid; place-items:center; border-radius:50%;
+}
+#feka-cita .cita-x:hover { background:#f7e5e8 }
+#feka-cita label { display:block; font-size:.9rem; margin-bottom:10px; min-width:0 }
+#feka-cita label span { color:#745866 }
+#feka-cita .cita-row { display:grid; grid-template-columns:1fr 1fr; gap:12px }
+#feka-cita :is(input,select,textarea) {
+  width:100%; min-width:0; display:block; border:1px solid #dbc6c9; background-color:white;
+  color:#381723; font:400 1rem/1.45 'DM Sans',sans-serif; border-radius:10px;
+  margin-top:5px; padding:9px 12px; height:44px;
+}
+#feka-cita select {
+  appearance:none; padding-right:30px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%2374182e' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-position:right 10px center; background-repeat:no-repeat;
+}
+#feka-cita form { margin-top:15px }
+#feka-cita .cita-precio, #feka-cita .cita-aviso {
+  display:block; font-size:.9rem; color:var(--cita-wine); background:#f9e8e8;
+  margin:2px 0 12px; padding:9px 12px; border-radius:10px; line-height:1.45;
+}
+#feka-cita .cita-aviso { margin-top:12px }
+#feka-cita textarea { height:auto; resize:vertical }
+#feka-cita :is(button,a,input,select,textarea):focus-visible { outline:2px solid var(--cita-wine); outline-offset:2px }
+#feka-cita .cita-cta {
+  display:flex; align-items:center; justify-content:center; width:100%; min-height:50px;
+  text-align:center; border-radius:40px; margin-top:16px; padding:12px;
+  text-decoration:none; color:white; background:var(--cita-wine);
+}
+#feka-cita .cita-cta:hover { background:#591025 }
+#feka-cita .cita-options { display:flex; justify-content:space-evenly; gap:12px; flex-wrap:wrap; margin-top:10px }
+#feka-cita .cita-options button { font-size:.93rem; min-height:44px; text-decoration:underline; text-underline-offset:4px }
+#feka-cita [role=status] { text-align:center; font-size:.9rem }
+@media(max-width:435px) {
+  #feka-cita { padding:20px 18px }
+  #feka-cita .cita-x { top:10px; right:10px }
+  #feka-cita .cita-row { gap:9px; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr) }
+  #feka-cita label { margin-bottom:10px }
+  #feka-cita .cita-row input { padding-inline:7px }
+  #feka-cita .cita-persona, #feka-cita .cita-extensiones { grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) }
+  #feka-cita .cita-row select { padding-left:7px; padding-right:22px; background-position:right 5px center }
+  #feka-cita .cita-options { gap:5px }
+  #feka-cita :is(input,select) { height:44px; padding-block:8px }
+}
+@media(max-width:375px) {
+  #feka-cita .cita-row { grid-template-columns:minmax(0,1fr); gap:0 }
+}

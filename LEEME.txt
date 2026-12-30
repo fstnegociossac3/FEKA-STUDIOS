@@ -1,0 +1,37 @@
+﻿FEKA STUDIOS
+Código fuente de la web publicada
+https://feka-studios.fstnegocios.chatgpt.site
+
+Cómo abrir la web
+1. Descomprime el ZIP completo.
+2. Abre index.html en tu navegador.
+3. Para editar el código, abre la carpeta completa en Visual Studio Code.
+4. Guarda los cambios y actualiza la página en el navegador para revisarlos.
+
+La web es estática y se puede abrir sin instalar dependencias. Conserva los nombres de las carpetas assets y fonts. Los enlaces de Instagram y WhatsApp requieren Internet.
+
+Archivos
+• index.html contiene los servicios, los botones para consultar precios, las preguntas frecuentes y los datos de contacto de Grecia Karelys Jara Reyna.
+• feka.css contiene el diseño para escritorio y celular.
+• feka.js controla los tonos, la galería interactiva y los favoritos.
+• citas.js genera el formulario y el mensaje de WhatsApp.
+• citas.css define los estilos del formulario.
+• assets contiene imágenes de referencia de los diseños.
+• fonts contiene las fuentes locales y sus licencias.
+• icono.svg es el ícono de la pestaña.
+
+Contacto y servicios
+El Instagram del estudio es https://www.instagram.com/feka_studios/
+El WhatsApp de Grecia es https://wa.me/51987895378
+Para cambiar el teléfono, actualiza los enlaces en index.html y citas.js, y el número visible en index.html.
+Las fichas de index.html contienen data-service, data-estudio y data-domicilio. Si cambia una tarifa, edita el importe que corresponda y el texto inicial de la ficha. Revisa también la portada y la guía de precios de diseño. El formulario lee las mismas tarifas que el catálogo. En citas.js se especifican las condiciones especiales del retiro de extensiones y el beneficio PUCP.
+
+Las tarifas y condiciones se revisaron el 30 de diciembre de 2026 en los destacados de @feka_studios.
+Estudio · https://www.instagram.com/stories/highlights/17913455883481120/
+Técnicas · https://www.instagram.com/stories/highlights/17964658542208883/
+Domicilio · https://www.instagram.com/stories/highlights/18017176736988546/
+
+El precio del retoque de kapping en estudio y el del esmaltado de pies quedan por consultar. La galería usa imágenes ilustrativas. El enlace a Instagram abre el perfil con trabajos del estudio.
+
+El formulario prepara una consulta. La persona revisa el texto y lo envía desde WhatsApp. Grecia confirma el precio y la cita. Los favoritos se guardan en el navegador si el dispositivo lo permite.
+Los cambios que hagas en tu equipo solo se verán en la web cuando vuelvas a publicar la versión editada.
